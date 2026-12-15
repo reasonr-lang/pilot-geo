@@ -5,4 +5,4 @@
 #   reasonrd --plugin pilot-geo.so test ../pilot-model/src
 module: example.com/pilot-geo/plugin
 plugins:
-  - github.com/tycheg/pilot-geo/native v0.7.6
+  - github.com/tycheg/pilot-geo/native v0.7.7

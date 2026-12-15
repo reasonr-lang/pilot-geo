@@ -44,7 +44,7 @@ The model requires the module in `reasonr.yaml`:
 
 ```yaml
 requires:
-  github.com/tycheg/pilot-geo: v0.7.6
+  github.com/tycheg/pilot-geo: v0.7.7
 ```
 
 The engine binary links the package `github.com/tycheg/pilot-geo/native`; the standard `reasonrd` does not:
