@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"math"
 
-	reasonr "github.com/tycheg/reasonr-compiler"
+	reasonr "github.com/reasonr-lang/reasonr-compiler"
 	h3 "github.com/uber/h3-go/v4"
 )
 

@@ -5,7 +5,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/tycheg/reasonr-engine/server"
+	"github.com/reasonr-lang/reasonr-engine/server"
 )
 
 // TestModel: a project with the modules runs its tests on reasonrd with

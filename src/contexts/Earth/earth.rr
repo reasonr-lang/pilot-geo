@@ -1,7 +1,7 @@
 # The native module Earth: distances and bearings on a spherical Earth of
 # radius 6371.0088 km (compiler plan 0030). The functions are Go code linked
 # into the engine: a binary that runs a model with this module imports
-# github.com/tycheg/pilot-geo/native. The pilot's bounded context Geo has
+# github.com/reasonr-lang/pilot-geo/native. The pilot's bounded context Geo has
 # the cities and regions; Earth is the geometry.
 
 native Earth

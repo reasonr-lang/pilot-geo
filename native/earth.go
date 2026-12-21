@@ -3,7 +3,7 @@ package native
 import (
 	"math"
 
-	reasonr "github.com/tycheg/reasonr-compiler"
+	reasonr "github.com/reasonr-lang/reasonr-compiler"
 )
 
 // EarthKm is the mean radius of the Earth in kilometers.
