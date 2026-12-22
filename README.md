@@ -44,7 +44,7 @@ The model requires the module in `reasonr.yaml`:
 
 ```yaml
 requires:
-  github.com/reasonr-lang/pilot-geo: v0.7.11
+  github.com/reasonr-lang/pilot-geo: v0.8.0
 ```
 
 The engine binary links the package `github.com/reasonr-lang/pilot-geo/native`; the standard `reasonrd` does not:
