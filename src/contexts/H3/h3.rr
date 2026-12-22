@@ -1,6 +1,6 @@
 # The native module H3: the hexagonal grid of Uber's H3 (compiler plan
 # 0030). The functions are Go code linked into the engine: a binary that
-# runs a model with this module imports github.com/tycheg/pilot-geo/native.
+# runs a model with this module imports github.com/reasonr-lang/pilot-geo/native.
 
 native H3
   ## An H3 cell: its index in hexadecimal, such as 8928308280fffff

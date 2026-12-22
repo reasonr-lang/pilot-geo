@@ -1,6 +1,6 @@
 # pilot-geo
 
-The geometry of [Fareline](https://github.com/tycheg/pilot-model), the ReasonR pilot: a module with two native modules (RFC §15.7, compiler plan 0030). Their declarations are in ReasonR, their bodies in Go.
+The geometry of [Fareline](https://github.com/reasonr-lang/pilot-model), the ReasonR pilot: a module with two native modules (RFC §15.7, compiler plan 0030). Their declarations are in ReasonR, their bodies in Go.
 
 ```rr
 ## The rider hears the car is about a kilometer away
@@ -44,12 +44,12 @@ The model requires the module in `reasonr.yaml`:
 
 ```yaml
 requires:
-  github.com/tycheg/pilot-geo: v0.7.11
+  github.com/reasonr-lang/pilot-geo: v0.7.11
 ```
 
-The engine binary links the package `github.com/tycheg/pilot-geo/native`; the standard `reasonrd` does not:
+The engine binary links the package `github.com/reasonr-lang/pilot-geo/native`; the standard `reasonrd` does not:
 
-- the platform image of [pilot-platform](https://github.com/tycheg/pilot-platform) lists it among the plugins of its manifest;
+- the platform image of [pilot-platform](https://github.com/reasonr-lang/pilot-platform) lists it among the plugins of its manifest;
 - or `reasonr-build -f plugin.yaml --host reasonrd -o pilot-geo.so` builds it as a binary plugin for an official `reasonrd` (compiler plan 0024), which `reasonrd --plugin pilot-geo.so` or `plugins:` of `engine.yaml` loads.
 
 `reasonrd` refuses to start a model whose native functions are not linked. The build needs cgo and a C compiler.

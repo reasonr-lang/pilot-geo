@@ -3,6 +3,6 @@
 module: example.com/nearby
 src: src
 requires:
-  github.com/tycheg/pilot-geo: v0.1.0
+  github.com/reasonr-lang/pilot-geo: v0.1.0
 replace:
-  github.com/tycheg/pilot-geo: ../..
+  github.com/reasonr-lang/pilot-geo: ../..

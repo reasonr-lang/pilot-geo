@@ -3,7 +3,7 @@ package native
 import (
 	"testing"
 
-	reasonr "github.com/tycheg/reasonr-compiler"
+	reasonr "github.com/reasonr-lang/reasonr-compiler"
 )
 
 // call runs a registered native function the way the interpreter does.
